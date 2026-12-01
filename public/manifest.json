@@ -1,0 +1,19 @@
+{
+  "short_name": "શાળા માહિતી",
+  "name": "School Information App — શાળા માહિતી એપ",
+  "description": "Google Sheets આધારિત ગુજરાતી શાળા અને વિદ્યાર્થી માહિતી ડેશબોર્ડ",
+  "icons": [
+    {
+      "src": "/src/assets/images/school_app_icon_1796104791014.jpg",
+      "sizes": "1024x1024",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#173B65",
+  "background_color": "#F5F7FC",
+  "orientation": "portrait-primary",
+  "lang": "gu"
+}
